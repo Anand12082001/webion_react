@@ -109,7 +109,7 @@ export default function Contact() {
                   {errors.message && <span className="form-error">{errors.message}</span>}
                 </div>
                 <button type="submit" disabled={loading} className="btn-primary">
-                  {loading ? 'Sending...' : 'Send Message &#8594;'}
+                  {loading ? 'Sending...' : 'Send Message '}
                 </button>
               </form>
             )}
